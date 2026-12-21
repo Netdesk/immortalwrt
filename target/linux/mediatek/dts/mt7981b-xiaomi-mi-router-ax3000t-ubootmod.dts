@@ -4,7 +4,7 @@
 #include "mt7981b-xiaomi-mi-router-ax3000t.dtsi"
 
 / {
-	model = "Xiaomi Mi Router AX3000T (OpenWrt U-Boot layout)";
+	model = "Xiaomi Mi Router AX3000T (OpenWrt U‑Boot layout, 256MiB SPI‑NAND)";
 	compatible = "xiaomi,mi-router-ax3000t-ubootmod", "mediatek,mt7981";
 
 	chosen {
@@ -16,7 +16,7 @@
 &partitions {
 	partition@600000 {
 		label = "ubi";
-		reg = <0x600000 0x7000000>;
+		reg = <0x600000 0xfa00000>;
 				compatible = "linux,ubi";
 
 				volumes {
